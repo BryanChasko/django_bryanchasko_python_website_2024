@@ -54,7 +54,9 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- no format or test command was found in this repo. add the commands here when the repo gets them
+- install (requirements.txt, README "Install dependencies"): `pip install -r requirements.txt`, inside a venv in the repo
+- django system check: `python3 bryan_chasko_django_app/manage.py check`
+- tests (bryan_chasko_django_app/bryanchasko_website/tests.py): `python3 bryan_chasko_django_app/manage.py test`
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
