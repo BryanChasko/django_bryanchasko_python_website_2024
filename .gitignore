@@ -4,3 +4,4 @@
 # Ignore virtual environment folders
 **/myvenv/
 **/venv_bryanchasko_django_website/
+.scratch/
